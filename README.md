@@ -51,7 +51,7 @@ java App
 3. Open `dinosor game\App.java`.
 4. Click **Run** above the `main` method or use the VS Code Java run button.
 
-cd "/e/oop project/dinosor game"
+cd "dinosor game"
 javac App.java ChromeDinosaur.java
 java App
 
