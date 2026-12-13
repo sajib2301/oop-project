@@ -1,6 +1,4 @@
-cd "D:\oop project\chrome-dinosaur-java"
-javac App.java ChromeDinosaur.java
-java Appimport java.awt.*;
+import java.awt.*;
 import java.awt.event.*;
 import java.util.ArrayList;
 import javax.swing.*;
