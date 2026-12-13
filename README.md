@@ -18,43 +18,29 @@ javac -version
 
 ### From PowerShell
 
-1. Open PowerShell in the project directory.
-2. Enter the game folder:
+Run these commands from the project root (`E:\oop project`):
 
 ```powershell
 cd "dinosor game"
-```
-
-3. Compile the Java source files:
-
-```powershell
 javac App.java ChromeDinosaur.java
+java App
 ```
 
-4. Run the game:
+Alternatively, run from the project root without permanently changing directories:
 
 ```powershell
-java App
+javac -d "dinosor game\build" "dinosor game\App.java" "dinosor game\ChromeDinosaur.java"
+Copy-Item -Recurse "dinosor game\img" "dinosor game\build\"
+java -cp "dinosor game\build" App
 ```
 
 ### From Bash
 
-1. Open Bash in the project directory.
-2. Enter the game folder:
+Run these commands from the project root (`/e/oop project`):
 
 ```bash
 cd "dinosor game"
-```
-
-3. Compile the Java source files:
-
-```bash
 javac App.java ChromeDinosaur.java
-```
-
-4. Run the game:
-
-```bash
 java App
 ```
 
@@ -64,6 +50,10 @@ java App
 2. Install the **Extension Pack for Java** if prompted.
 3. Open `dinosor game\App.java`.
 4. Click **Run** above the `main` method or use the VS Code Java run button.
+
+cd "/e/oop project/dinosor game"
+javac App.java ChromeDinosaur.java
+java App
 
 ## Controls
 
