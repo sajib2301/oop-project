@@ -37,6 +37,27 @@ javac App.java ChromeDinosaur.java
 java App
 ```
 
+### From Bash
+
+1. Open Bash in the project directory.
+2. Enter the game folder:
+
+```bash
+cd "dinosor game"
+```
+
+3. Compile the Java source files:
+
+```bash
+javac App.java ChromeDinosaur.java
+```
+
+4. Run the game:
+
+```bash
+java App
+```
+
 ### From Visual Studio Code
 
 1. Open the `oop project` folder in VS Code.
